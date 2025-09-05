@@ -1,0 +1,14 @@
+{
+  "name": "chat-ws",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "ws": "8.13.0",
+    "express": "4.19.2"
+  }
+}
